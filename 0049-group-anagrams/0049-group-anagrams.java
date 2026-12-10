@@ -1,22 +1,22 @@
-class Solution { //Pattern: HasMap+array freq
+class Solution {  //Pattern: HasMap (+ array freq + stringBuilder)
     public List<List<String>> groupAnagrams(String[] strs) {
+        Map< String,List<String> > anagramGroups=new HashMap<>(); //hashFreqcode,string
 
-        HashMap<String, List<String>> map = new HashMap<>();
-        for (String str : strs) {
-            int[] freq = new int[26];
+        for(String str: strs){
+            //generating freqHashCode
+            int freq[]=new int[26];
+            for(int index=0;index<str.length();++index){
+                freq[str.charAt(index)-'a']++;
+            }
+            StringBuilder hash_freq_code=new StringBuilder();
+            for(int count: freq){
+                hash_freq_code.append('@').append(count);
+            }
 
-            // Count freq of each character
-            for (char ch : str.toCharArray()) {
-                freq[ch - 'a']++;
-            }
-            // Create a unique key(HashCode)
-            StringBuilder key = new StringBuilder();
-            for (int count : freq) {
-                key.append('#').append(count);
-            }
-            // Store in HashMap
-            map.computeIfAbsent(key.toString(), k -> new ArrayList<>()).add(str);
+            //Store in HashMap
+            anagramGroups.computeIfAbsent(hash_freq_code.toString(),
+                                            unused->new ArrayList<>() ).add(str);
         }
-        return new ArrayList<>(map.values());
+        return new ArrayList<>(anagramGroups.values());
     }
 }

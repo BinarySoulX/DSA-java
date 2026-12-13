@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/BinarySoulX/DSA-java/tree/master/0139-word-break) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/BinarySoulX/DSA-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/BinarySoulX/DSA-java/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/BinarySoulX/DSA-java/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/BinarySoulX/DSA-java/tree/master/0283-move-zeroes) |
 | [0377-combination-sum-iv](https://github.com/BinarySoulX/DSA-java/tree/master/0377-combination-sum-iv) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/BinarySoulX/DSA-java/tree/master/0004-median-of-two-sorted-arrays) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/BinarySoulX/DSA-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
 | [0658-find-k-closest-elements](https://github.com/BinarySoulX/DSA-java/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/BinarySoulX/DSA-java/tree/master/0713-subarray-product-less-than-k) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/mdabdur10/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/BinarySoulX/DSA-java/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/BinarySoulX/DSA-java/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/BinarySoulX/DSA-java/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/BinarySoulX/DSA-java/tree/master/0274-h-index) |
 | [0628-maximum-product-of-three-numbers](https://github.com/BinarySoulX/DSA-java/tree/master/0628-maximum-product-of-three-numbers) |
 | [0658-find-k-closest-elements](https://github.com/BinarySoulX/DSA-java/tree/master/0658-find-k-closest-elements) |
@@ -100,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/BinarySoulX/DSA-java/tree/master/0048-rotate-image) |
 | [0168-excel-sheet-column-title](https://github.com/BinarySoulX/DSA-java/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/BinarySoulX/DSA-java/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/BinarySoulX/DSA-java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0486-predict-the-winner](https://github.com/BinarySoulX/DSA-java/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/BinarySoulX/DSA-java/tree/master/0509-fibonacci-number) |
@@ -118,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/BinarySoulX/DSA-java/tree/master/0029-divide-two-integers) |
+| [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/BinarySoulX/DSA-java/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/BinarySoulX/DSA-java/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Enumeration
@@ -206,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/BinarySoulX/DSA-java/tree/master/0160-intersection-of-two-linked-lists) |
 | [0208-implement-trie-prefix-tree](https://github.com/BinarySoulX/DSA-java/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/BinarySoulX/DSA-java/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/BinarySoulX/DSA-java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/BinarySoulX/DSA-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/BinarySoulX/DSA-java/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |

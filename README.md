@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/BinarySoulX/DSA-java/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/BinarySoulX/DSA-java/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/BinarySoulX/DSA-java/tree/master/0048-rotate-image) |
+| [0067-add-binary](https://github.com/BinarySoulX/DSA-java/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/BinarySoulX/DSA-java/tree/master/0168-excel-sheet-column-title) |
 | [0189-rotate-array](https://github.com/BinarySoulX/DSA-java/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/BinarySoulX/DSA-java/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/BinarySoulX/DSA-java/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/BinarySoulX/DSA-java/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/BinarySoulX/DSA-java/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/BinarySoulX/DSA-java/tree/master/0049-group-anagrams) |
+| [0067-add-binary](https://github.com/BinarySoulX/DSA-java/tree/master/0067-add-binary) |
 | [0076-minimum-window-substring](https://github.com/BinarySoulX/DSA-java/tree/master/0076-minimum-window-substring) |
 | [0079-word-search](https://github.com/BinarySoulX/DSA-java/tree/master/0079-word-search) |
 | [0139-word-break](https://github.com/BinarySoulX/DSA-java/tree/master/0139-word-break) |
@@ -303,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/BinarySoulX/DSA-java/tree/master/0067-add-binary) |
 | [0844-backspace-string-compare](https://github.com/BinarySoulX/DSA-java/tree/master/0844-backspace-string-compare) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/BinarySoulX/DSA-java/tree/master/2022-convert-1d-array-into-2d-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/BinarySoulX/DSA-java/tree/master/3069-distribute-elements-into-two-arrays-i) |

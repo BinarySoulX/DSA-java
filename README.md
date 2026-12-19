@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/BinarySoulX/DSA-java/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/BinarySoulX/DSA-java/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/BinarySoulX/DSA-java/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2596-check-knight-tour-configuration](https://github.com/BinarySoulX/DSA-java/tree/master/2596-check-knight-tour-configuration) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/BinarySoulX/DSA-java/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/BinarySoulX/DSA-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/BinarySoulX/DSA-java/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/BinarySoulX/DSA-java/tree/master/0079-word-search) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/mdabdur10/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/BinarySoulX/DSA-java/tree/master/2022-convert-1d-array-into-2d-array) |
+| [2596-check-knight-tour-configuration](https://github.com/BinarySoulX/DSA-java/tree/master/2596-check-knight-tour-configuration) |
 ## Math
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/BinarySoulX/DSA-java/tree/master/0257-binary-tree-paths) |
 | [0617-merge-two-binary-trees](https://github.com/BinarySoulX/DSA-java/tree/master/0617-merge-two-binary-trees) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/BinarySoulX/DSA-java/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
+| [2596-check-knight-tour-configuration](https://github.com/BinarySoulX/DSA-java/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Tree
 |  |
 | ------- |
@@ -313,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/BinarySoulX/DSA-java/tree/master/0067-add-binary) |
 | [0844-backspace-string-compare](https://github.com/BinarySoulX/DSA-java/tree/master/0844-backspace-string-compare) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/BinarySoulX/DSA-java/tree/master/2022-convert-1d-array-into-2d-array) |
+| [2596-check-knight-tour-configuration](https://github.com/BinarySoulX/DSA-java/tree/master/2596-check-knight-tour-configuration) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/BinarySoulX/DSA-java/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/BinarySoulX/DSA-java/tree/master/3498-reverse-degree-of-a-string) |
 ## Backtracking
@@ -398,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0112-path-sum](https://github.com/BinarySoulX/DSA-java/tree/master/0112-path-sum) |
 | [0617-merge-two-binary-trees](https://github.com/BinarySoulX/DSA-java/tree/master/0617-merge-two-binary-trees) |
+| [2596-check-knight-tour-configuration](https://github.com/BinarySoulX/DSA-java/tree/master/2596-check-knight-tour-configuration) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |

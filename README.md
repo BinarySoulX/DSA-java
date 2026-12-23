@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/BinarySoulX/DSA-java/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/BinarySoulX/DSA-java/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/BinarySoulX/DSA-java/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/BinarySoulX/DSA-java/tree/master/0283-move-zeroes) |
 | [0392-is-subsequence](https://github.com/BinarySoulX/DSA-java/tree/master/0392-is-subsequence) |
 | [0658-find-k-closest-elements](https://github.com/BinarySoulX/DSA-java/tree/master/0658-find-k-closest-elements) |
@@ -302,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/BinarySoulX/DSA-java/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0234-palindrome-linked-list) |
 | [0486-predict-the-winner](https://github.com/BinarySoulX/DSA-java/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/BinarySoulX/DSA-java/tree/master/0509-fibonacci-number) |
 ## Game Theory
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/BinarySoulX/DSA-java/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/BinarySoulX/DSA-java/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/BinarySoulX/DSA-java/tree/master/0622-design-circular-queue) |
 ## Queue
@@ -378,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/0032-longest-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/BinarySoulX/DSA-java/tree/master/0094-binary-tree-inorder-traversal) |
+| [0234-palindrome-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/BinarySoulX/DSA-java/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/BinarySoulX/DSA-java/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/BinarySoulX/DSA-java/tree/master/0901-online-stock-span) |

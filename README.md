@@ -258,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/BinarySoulX/DSA-java/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/BinarySoulX/DSA-java/tree/master/0257-binary-tree-paths) |
 | [0392-is-subsequence](https://github.com/BinarySoulX/DSA-java/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/BinarySoulX/DSA-java/tree/master/0394-decode-string) |
 | [0844-backspace-string-compare](https://github.com/BinarySoulX/DSA-java/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/BinarySoulX/DSA-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/1021-remove-outermost-parentheses) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/BinarySoulX/DSA-java/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/BinarySoulX/DSA-java/tree/master/0394-decode-string) |
 | [0486-predict-the-winner](https://github.com/BinarySoulX/DSA-java/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/BinarySoulX/DSA-java/tree/master/0509-fibonacci-number) |
 ## Game Theory
@@ -384,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0071-simplify-path](https://github.com/BinarySoulX/DSA-java/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/BinarySoulX/DSA-java/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/BinarySoulX/DSA-java/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/BinarySoulX/DSA-java/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/BinarySoulX/DSA-java/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/BinarySoulX/DSA-java/tree/master/0901-online-stock-span) |

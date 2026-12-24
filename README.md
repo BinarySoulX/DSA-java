@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/BinarySoulX/DSA-java/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/BinarySoulX/DSA-java/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/BinarySoulX/DSA-java/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/BinarySoulX/DSA-java/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/BinarySoulX/DSA-java/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/BinarySoulX/DSA-java/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/BinarySoulX/DSA-java/tree/master/0051-n-queens) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/BinarySoulX/DSA-java/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/BinarySoulX/DSA-java/tree/master/0015-3sum) |
+| [0042-trapping-rain-water](https://github.com/BinarySoulX/DSA-java/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/BinarySoulX/DSA-java/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/BinarySoulX/DSA-java/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/BinarySoulX/DSA-java/tree/master/0160-intersection-of-two-linked-lists) |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/BinarySoulX/DSA-java/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/BinarySoulX/DSA-java/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/BinarySoulX/DSA-java/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/BinarySoulX/DSA-java/tree/master/0139-word-break) |
@@ -383,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/0032-longest-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/BinarySoulX/DSA-java/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/BinarySoulX/DSA-java/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/BinarySoulX/DSA-java/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/BinarySoulX/DSA-java/tree/master/0234-palindrome-linked-list) |
@@ -446,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/BinarySoulX/DSA-java/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/BinarySoulX/DSA-java/tree/master/0496-next-greater-element-i) |
 | [0901-online-stock-span](https://github.com/BinarySoulX/DSA-java/tree/master/0901-online-stock-span) |
 ## Data Stream

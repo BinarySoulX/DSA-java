@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/BinarySoulX/DSA-java/tree/master/0067-add-binary) |
 | [0268-missing-number](https://github.com/BinarySoulX/DSA-java/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/BinarySoulX/DSA-java/tree/master/0371-sum-of-two-integers) |
+| [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/BinarySoulX/DSA-java/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/BinarySoulX/DSA-java/tree/master/3514-number-of-unique-xor-triplets-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/BinarySoulX/DSA-java/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Enumeration
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/BinarySoulX/DSA-java/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/BinarySoulX/DSA-java/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/BinarySoulX/DSA-java/tree/master/0496-next-greater-element-i) |
+| [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/BinarySoulX/DSA-java/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/BinarySoulX/DSA-java/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2190-most-frequent-number-following-key-in-an-array](https://github.com/BinarySoulX/DSA-java/tree/master/2190-most-frequent-number-following-key-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/BinarySoulX/DSA-java/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/BinarySoulX/DSA-java/tree/master/0394-decode-string) |
 | [0844-backspace-string-compare](https://github.com/BinarySoulX/DSA-java/tree/master/0844-backspace-string-compare) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/BinarySoulX/DSA-java/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/BinarySoulX/DSA-java/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 | [1021-remove-outermost-parentheses](https://github.com/BinarySoulX/DSA-java/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/BinarySoulX/DSA-java/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1927-sum-game](https://github.com/BinarySoulX/DSA-java/tree/master/1927-sum-game) |
@@ -391,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/BinarySoulX/DSA-java/tree/master/0239-sliding-window-maximum) |
 | [0658-find-k-closest-elements](https://github.com/BinarySoulX/DSA-java/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/BinarySoulX/DSA-java/tree/master/0713-subarray-product-less-than-k) |
+| [1016-binary-string-with-substrings-representing-1-to-n](https://github.com/BinarySoulX/DSA-java/tree/master/1016-binary-string-with-substrings-representing-1-to-n) |
 ## Stack
 |  |
 | ------- |
